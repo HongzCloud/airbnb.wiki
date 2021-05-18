@@ -81,7 +81,7 @@ body
     "kid(유아)": 2
   },
   "location": {  // FE는 임의의 초기값
-    "Latitude(위도)": 37.566826,
+    "latitude(위도)": 37.566826,
     "longitude(경도)": 126.9786567
   }
 }
@@ -97,7 +97,7 @@ body
     "id": 1,
     "image": "url",
     "location": {  // FE는 임의의 초기값
-      "Latitude(위도)": 37.566826,
+      "latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
     },
     "name": "Specious and Comfortable cozy bouse #4",
@@ -111,7 +111,7 @@ body
     "id": 2,
     "image": "url",
     "location": {
-      "Latitude(위도)": 37.566826,
+      "latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
     },
     "name": "Specious and Comfortable cozy bouse #4",
@@ -141,7 +141,7 @@ body
      "end": "date()"
   },
   "location": {
-    "Latitude(위도)": 37.566826,
+    "latitude(위도)": 37.566826,
     "longitude(경도)": 126.9786567
   }
 }
