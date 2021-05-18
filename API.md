@@ -65,10 +65,6 @@ header
 
 - #### Request
 
-header
-
-``
-
 body
 
 ```json
@@ -137,10 +133,6 @@ body
 
 - #### Request
 
-header
-
-``
-
 body
 
 ```json
@@ -190,19 +182,11 @@ body
 
 ### 숙소 예약 페이지 요청
 
-`GET /houses/{id}`
+`GET /houses/{houseId}`
 
 - #### Request
 
-header
-
-query string
-
-`id`
-
-body
-
-``
+query string: `houseId`
 
 - #### Response
 
@@ -223,15 +207,11 @@ body
 
 ### 숙소 예약 요청
 
-`POST /houses/{id}`
+`POST /houses/{houseId}`
 
 - #### Request
 
-header
-
-query string
-
-`id`
+query string: `houseId`
 
 body
 
@@ -260,11 +240,7 @@ body
 
 header
 
-``
-
-body
-
-``
+`Authorization: Bearer {token}`
 
 - #### Response
 
@@ -293,19 +269,15 @@ body
 
 ### 위시 요청
 
-`POST /houses/wishes/{id}`
+`POST /houses/wishes/{houseId}`
 
 - #### Request
 
+query string: `houseId`
+
 header
 
-query string
-
-`id`
-
-body
-
-``
+`Authorization: Bearer {token}`
 
 - #### Response
 
@@ -321,11 +293,7 @@ body
 
 header
 
-``
-
-body
-
-``
+`Authorization: Bearer {token}`
 
 - #### Response
 
@@ -354,17 +322,15 @@ body
 
 ### 숙소 예약 상세 정보 요청
 
-`GET /houses/reservation/{id}`
+`GET /houses/reservation/{houseId}`
 
 - #### Request
 
+query string: `houseId'
+
 header
 
-``
-
-body
-
-``
+`Authorization: Bearer {token}`
 
 - #### Response
 
@@ -390,19 +356,15 @@ body
 
 ### 숙소 예약 취소 요청
 
-`DELETE /house/reservation/{id}`
+`DELETE /house/reservation/{houseId}`
 
 - #### Request
 
+query string: `houseId `
+
 header
 
-query string
-
-`id`
-
-body
-
-``
+`Authorization: Bearer {token}`
 
 - #### Response
 
