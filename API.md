@@ -4,7 +4,7 @@
 
 - ##### Request
 
-`query params`: `code`
+`query params: code`
 
 - ##### Response
 
@@ -185,7 +185,7 @@ body
 
 - #### Request
 
-`query string`: `houseId`
+`query string: houseId`
 
 - #### Response
 
@@ -272,7 +272,7 @@ header
 
 - #### Request
 
-`query string`: `houseId`
+`query string: houseId`
 
 header
 
@@ -325,7 +325,7 @@ header
 
 - #### Request
 
-`query string`: `houseId'
+`query string: houseId'
 
 header
 
@@ -359,7 +359,7 @@ header
 
 - #### Request
 
-`query string`: `houseId `
+`query string: houseId `
 
 header
 
