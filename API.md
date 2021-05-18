@@ -7,7 +7,7 @@ query params
 
 `code`
 
-##### - Response
+- ##### Response
 
 200 Ok
 ```json
@@ -36,13 +36,13 @@ query params
 
 `GET /logout`
 
-#### Request
+- #### Request
 
 header
 
 `Authorization: Bearer {token}`
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -63,7 +63,7 @@ header
 
 `GET /houses`
 
-#### Request
+- #### Request
 
 header
 
@@ -92,7 +92,7 @@ body
 }
 ```
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -135,7 +135,7 @@ body
 
 `GET /houses/charges`
 
-#### Request
+- #### Request
 
 header
 
@@ -156,7 +156,7 @@ body
 }
 ```
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -172,7 +172,7 @@ body
 
 ``
 
-#### Request
+- #### Request
 
 header
 
@@ -182,7 +182,7 @@ body
 
 ``
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -192,7 +192,7 @@ body
 
 `GET /houses/{id}`
 
-#### Request
+- #### Request
 
 header
 
@@ -204,7 +204,7 @@ body
 
 ``
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -225,7 +225,7 @@ body
 
 `POST /houses/{id}`
 
-#### Request
+- #### Request
 
 header
 
@@ -246,7 +246,7 @@ body
 }
 ```
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -256,7 +256,7 @@ body
 
 `GET /houses/reservation`
 
-#### Request
+- #### Request
 
 header
 
@@ -266,7 +266,7 @@ body
 
 ``
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -295,7 +295,7 @@ body
 
 `GET /houses/reservation/{id}`
 
-#### Request
+- #### Request
 
 header
 
@@ -305,7 +305,7 @@ body
 
 ``
 
-#### Response
+- #### Response
 
 200 Ok
 
@@ -332,7 +332,7 @@ body
 
 ``
 
-#### Request
+- #### Request
 
 header
 
@@ -342,9 +342,8 @@ body
 
 ``
 
-#### Response
+- #### Response
 
 200 Ok
-
 
 
