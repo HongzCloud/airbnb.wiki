@@ -7,7 +7,7 @@ query params
 
 `code`
 
-##### Response
+##### - Response
 
 200 Ok
 ```json
