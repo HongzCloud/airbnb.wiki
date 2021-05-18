@@ -100,7 +100,7 @@ body
 [
   { 
     "id": 1,
-    "image": url,
+    "image": "url",
     "location": {  // FE는 임의의 초기값
       "Latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
@@ -114,7 +114,7 @@ body
   }, 
   { 
     "id": 2,
-    "image": url,
+    "image": "url",
     "location": {
       "Latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
@@ -252,6 +252,64 @@ body
 
 ---
 
+### 위시 리스트 요청
+
+`GET /houses/wishes`
+
+- #### Request
+
+header
+
+``
+
+body
+
+``
+
+- #### Response
+
+200 Ok
+[
+  {
+    "id": 1,
+    "name": "비담집, 비우고담은집",
+    "charge": 308571,
+    "wish": true,
+    "grage": 4.98,
+  },
+  {
+    "id": 2,
+    "name": "비담집, 비우고담은집",
+    "charge": 308571,
+    "wish": true,
+    "grage": 4.98,
+  },
+]
+
+---
+
+### 위시 요청
+
+`POST /houses/wishes/{id}`
+
+- #### Request
+
+header
+
+query string
+
+`id`
+
+body
+
+``
+
+- #### Response
+
+200 Ok
+
+---
+
 ### 숙소 예약 리스트 요청
 
 `GET /houses/reservation`
@@ -314,7 +372,7 @@ body
   "id": 2,
   "images": "[url, url]",
   "location": "서초구, 서울, 한국",
-  "name": "Specious and Comfortable cozy house #4"
+  "name": "Specious and Comfortable cozy house #4",
   "checkIn": "2021년 5월 17일 오후 4:00",
   "checkOut": "2021년 6월 4일 오후 12:00",
   "description": {
@@ -324,6 +382,31 @@ body
   }
 }
 ```
+
+---
+
+### 숙소 예약 취소 요청
+
+`DELETE /house/reservation/{id}`
+
+- #### Request
+
+header
+
+query string
+
+`id`
+
+body
+
+``
+
+- #### Response
+
+200 Ok
+
+
+
 
 
 ---
