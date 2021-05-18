@@ -168,11 +168,33 @@ body
 
 ---
 
+### 숙소 상세 페이지 요청 (ios만 해당)
+
+``
+
+#### Request
+
+header
+
+``
+
+body
+
+``
+
+#### Response
+
+200 Ok
+
+---
+
 ### 숙소 예약 페이지 요청
 
 `GET /houses/{id}`
 
 #### Request
+
+header
 
 query string
 
@@ -196,6 +218,113 @@ body
   "discount": 4
 }
 ```
+
+---
+
+### 숙소 예약 요청
+
+`POST /houses/{id}`
+
+#### Request
+
+header
+
+query string
+
+`id`
+
+body
+
+```json
+{
+  "date": { 
+    "start": "date()",
+    "end": "date()"
+  },
+  "people": {
+  "guest(성인 + 어린이)": 3
+}
+```
+
+#### Response
+
+200 Ok
+
+---
+
+### 숙소 예약 리스트 요청
+
+`GET /houses/reservation`
+
+#### Request
+
+header
+
+``
+
+body
+
+``
+
+#### Response
+
+200 Ok
+
+```json
+[
+  {
+    "id": 1,
+    "image: url,
+    "date": "2021년 5월 17일 - 2021년 6월 4일",
+    "location": "서초구, 서울, 한국",
+    "name": "Specious and Comfortable cozy house #4"
+  },
+  {
+    "id": 2,
+    "image: url,
+    "date": "2021년 5월 17일 - 2021년 6월 4일",
+    "location": "서초구, 서울, 한국",
+    "name": "Specious and Comfortable cozy house #4"
+  },
+]
+```
+
+---
+
+### 숙소 예약 상세 정보 요청
+
+`GET /houses/reservation/{id}`
+
+#### Request
+
+header
+
+``
+
+body
+
+``
+
+#### Response
+
+200 Ok
+
+```json
+{
+  "id": 2,
+  "images": "[url, url]",
+  "location": "서초구, 서울, 한국",
+  "name": "Specious and Comfortable cozy house #4"
+  "checkIn": "2021년 5월 17일 오후 4:00",
+  "checkOut": "2021년 6월 4일 오후 12:00",
+  "description": {
+    "host": "Jong님",
+    "option": "집전체 • 게스트 3명",
+    "charge": 1488195
+  }
+}
+```
+
 
 ---
 
