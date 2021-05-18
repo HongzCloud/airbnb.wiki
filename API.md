@@ -234,7 +234,7 @@ body
 
 ### 위시 리스트 요청
 
-`GET /houses/wishes`
+`GET /wishes`
 
 - #### Request
 
@@ -269,7 +269,7 @@ header
 
 ### 위시 요청
 
-`POST /houses/wishes/{houseId}`
+`POST /wishes/{houseId}`
 
 - #### Request
 
@@ -287,7 +287,7 @@ header
 
 ### 숙소 예약 리스트 요청
 
-`GET /houses/reservation`
+`GET /reservation`
 
 - #### Request
 
@@ -322,7 +322,7 @@ header
 
 ### 숙소 예약 상세 정보 요청
 
-`GET /houses/reservation/{houseId}`
+`GET /reservation/{houseId}`
 
 - #### Request
 
@@ -356,7 +356,7 @@ header
 
 ### 숙소 예약 취소 요청
 
-`DELETE /house/reservation/{houseId}`
+`DELETE /reservation/{houseId}`
 
 - #### Request
 
