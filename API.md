@@ -3,9 +3,8 @@
 `POST /login?code={asdf3421}`
 
 - ##### Request
-query params
 
-`code`
+`query params`: `code`
 
 - ##### Response
 
@@ -186,7 +185,7 @@ body
 
 - #### Request
 
-query string: `houseId`
+`query string`: `houseId`
 
 - #### Response
 
@@ -211,7 +210,7 @@ query string: `houseId`
 
 - #### Request
 
-query string: `houseId`
+`query string`: `houseId`
 
 body
 
@@ -273,7 +272,7 @@ header
 
 - #### Request
 
-query string: `houseId`
+`query string`: `houseId`
 
 header
 
@@ -326,7 +325,7 @@ header
 
 - #### Request
 
-query string: `houseId'
+`query string`: `houseId'
 
 header
 
@@ -360,7 +359,7 @@ header
 
 - #### Request
 
-query string: `houseId `
+`query string`: `houseId `
 
 header
 
