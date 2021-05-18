@@ -255,14 +255,14 @@ header
     "name": "비담집, 비우고담은집",
     "charge": 308571,
     "wish": true,
-    "grage": 4.98,
+    "grade": 4.98,
   },
   {
     "id": 2,
     "name": "비담집, 비우고담은집",
     "charge": 308571,
     "wish": true,
-    "grage": 4.98,
+    "grade": 4.98,
   },
 ]
 ```
