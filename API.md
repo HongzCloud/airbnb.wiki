@@ -269,6 +269,8 @@ body
 - #### Response
 
 200 Ok
+
+```json
 [
   {
     "id": 1,
@@ -285,6 +287,7 @@ body
     "grage": 4.98,
   },
 ]
+```
 
 ---
 
@@ -406,27 +409,5 @@ body
 200 Ok
 
 
-
-
-
----
-
-### 숙소 검색 요청
-
-``
-
-- #### Request
-
-header
-
-``
-
-body
-
-``
-
-- #### Response
-
-200 Ok
 
 
