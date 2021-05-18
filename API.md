@@ -69,8 +69,8 @@ body
 ```json
 {
   "date": { 
-     "start": "date()",
-     "end": "date()"
+     "start": "2021-05-18",
+     "end": "2021-05-25"
   },
   "charge": {
      "start": 10000,
@@ -137,12 +137,12 @@ body
 ```json
 {
   "date": { 
-     "start": "date()",
-     "end": "date()"
+     "start": "2021-05-18",
+     "end": "2021-05-25"
   },
   "location": {
-    "latitude(위도)": 37.566826,
-    "longitude(경도)": 126.9786567
+    "latitude": 37.566826,
+    "longitude": 126.9786567
   }
 }
 ```
@@ -217,8 +217,8 @@ body
 ```json
 {
   "date": { 
-    "start": "date()",
-    "end": "date()"
+     "start": "2021-05-18",
+     "end": "2021-05-25"
   },
   "people": {
   "guest(성인 + 어린이)": 3
