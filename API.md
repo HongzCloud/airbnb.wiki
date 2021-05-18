@@ -2,7 +2,7 @@
 
 `POST /login?code={asdf3421}`
 
-##### - Request
+- ##### Request
 query params
 
 `code`
