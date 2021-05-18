@@ -281,7 +281,7 @@ body
   },
   {
     "id": 2,
-    "image": url,
+    "image": "url",
     "date": "2021년 5월 17일 - 2021년 6월 4일",
     "location": "서초구, 서울, 한국",
     "name": "Specious and Comfortable cozy house #4"
