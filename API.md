@@ -67,12 +67,19 @@ header
 query prams
 
 `checkIn=2021-05-18`
+
 `checkOut=2021-05-25`
+
 `minCharge=10000`
+
 `maxCharge=1000000`
+
 `guest=3` 
+
 `kid=0` 유아
+
 `latitude=37.566826` 위도
+
 `longitude=126.9786567` 경도
 
 - #### Response
@@ -125,8 +132,11 @@ query prams
 query prams
 
 `checkIn=2021-05-18`
+
 `checkOut=2021-05-25`
+
 `latitude=37.566826` 위도
+
 `longitude=126.9786567` 경도
 
 - #### Response
