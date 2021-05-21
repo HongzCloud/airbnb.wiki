@@ -64,28 +64,16 @@ header
 
 - #### Request
 
-body
+query prams
 
-```json
-{
-  "date": { 
-     "start": "2021-05-18",
-     "end": "2021-05-25"
-  },
-  "charge": {
-     "start": 10000,
-     "end": 1000000
-  },
-  "people": {
-    "guest(성인 + 어린이)": 3,
-    "kid(유아)": 2
-  },
-  "location": {  // FE는 임의의 초기값
-    "latitude(위도)": 37.566826,
-    "longitude(경도)": 126.9786567
-  }
-}
-```
+`checkIn=2021-05-18`
+`checkOut=2021-05-25`
+`minCharge=10000`
+`maxCharge=1000000`
+`guest=3` 
+`kid=0` 유아
+`latitude=37.566826` 위도
+`longitude=126.9786567` 경도
 
 - #### Response
 
@@ -134,20 +122,12 @@ body
 
 - #### Request
 
-body
+query prams
 
-```json
-{
-  "date": { 
-     "start": "2021-05-18",
-     "end": "2021-05-25"
-  },
-  "location": {
-    "latitude": 37.566826,
-    "longitude": 126.9786567
-  }
-}
-```
+`checkIn=2021-05-18`
+`checkOut=2021-05-25`
+`latitude=37.566826` 위도
+`longitude=126.9786567` 경도
 
 - #### Response
 
