@@ -5,7 +5,9 @@
 - ##### Request
 
 query params
+
 `code=asdf3421`
+
 `type=fe or ios`
 
 - ##### Response
