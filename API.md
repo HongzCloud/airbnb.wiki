@@ -8,7 +8,7 @@ query params
 
 `code=asdf3421`
 
-`type=fe or ios`
+`typeCode=1(FE) or 2(iOS)`
 
 - ##### Response
 
