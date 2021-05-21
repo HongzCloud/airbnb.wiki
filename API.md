@@ -1,10 +1,12 @@
 ### 로그인 요청
 
-`POST /login?code={asdf3421}`
+`POST /login`
 
 - ##### Request
 
-`query params: code`
+query params
+`code=asdf3421`
+`type=fe or ios`
 
 - ##### Response
 
