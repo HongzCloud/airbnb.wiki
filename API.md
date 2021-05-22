@@ -190,11 +190,9 @@ body
 ```json
 {
   "charge": 71466,
-  "fee": {
-    "cleaning": 25996,
-    "service": 182468,
-  },
-  "discount": 4
+  "cleaningRatio": 0.02,
+  "serviceRatio": 7.24,
+  "discountRatio": 4
 }
 ```
 
@@ -218,7 +216,8 @@ body
   },
   "people": {
     "guest(성인 + 어린이)": 3
-  }
+  },
+  "totalCharge": 1324500
 }
 ```
 
