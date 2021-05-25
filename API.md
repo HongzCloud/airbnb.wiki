@@ -204,6 +204,8 @@ body
 
 - #### Request
 
+`Authorization: Bearer {token}`
+
 `query string`: `houseId`
 
 body
