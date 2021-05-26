@@ -179,13 +179,13 @@ header
 
 ```json
 {
-  “name”: Spacious and Comfortable cozy house #4,
-  “images”: [url, url, url],
+  “name”: "Spacious and Comfortable cozy house #4,
+  “images”: ["url", "url", "url"],
   “review”: 270,
   “location”: “서초구, 서울, 한국”,
-  “host”: 레지던스 전체 호스트: Jong님”,
-  “hostImage”: url,
-  “option”: [option string, opsion string],
+  “host”: "레지던스 전체 호스트: Jong님”,
+  “hostImage”: "url",
+  “option”: ["option string", "opsion string"],
   “description”: “강남역 5번 출구에서 도보로 이동가능합니다. 지하철 …”
   “charge”: 72206,
   “wish”: false
