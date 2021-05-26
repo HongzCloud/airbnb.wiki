@@ -165,21 +165,32 @@ query prams
 
 ### 숙소 상세 페이지 요청 (ios만 해당, 구상 중)
 
-``
+`GET /houses/detail/{houseId}`
 
 - #### Request
 
 header
 
-``
-
-body
-
-``
+`query string`: `houseId`
 
 - #### Response
 
 200 Ok
+
+```json
+{
+  “name”: Spacious and Comfortable cozy house #4,
+  “images”: [url, url, url],
+  “review”: 270,
+  “location”: “서초구, 서울, 한국”,
+  “host”: 레지던스 전체 호스트: Jong님”,
+  “hostImage”: url,
+  “option”: [option string, opsion string],
+  “description”: “강남역 5번 출구에서 도보로 이동가능합니다. 지하철 …”
+  “charge”: 72206,
+  “wish”: false
+}
+```
 
 ---
 
