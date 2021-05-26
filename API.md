@@ -99,12 +99,16 @@ query prams
       "latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
     },
+    "local": "서초구의 아파트 전체",
     "name": "Specious and Comfortable cozy bouse #4",
     "charge": "15400", // 1박 값만
     "grade": 4.60,
     "review": 270,
     "description": "강남역 5번 출구에서 도보로 이동가능합니다. ...",
-    "option": "최대 인원 3명 • 원룸 • 침대 1개 • 욕실 1개 ...",
+    "option": [
+            "최대 인원 4명 • 침실 1개 • 침대 1개 • 욕실 1개",
+            "주방 • 무선 인터넷 • 에어컨 • 헤어드라이기"
+        ],
     "wish": true
   }, 
   { 
@@ -114,12 +118,16 @@ query prams
       "latitude(위도)": 37.566826,
       "longitude(경도)": 126.9786567
     },
+    "local": "서초구의 아파트 전체",
     "name": "Specious and Comfortable cozy bouse #4",
     "charge": "15400", // 1박 값만
     "grade": 4.60,
     "review": 270,
     "description": "강남역 5번 출구에서 도보로 이동가능합니다. ...",
-    "option": "최대 인원 3명 • 원룸 • 침대 1개 • 욕실 1개 ...",
+    "option": [
+            "최대 인원 4명 • 침실 1개 • 침대 1개 • 욕실 1개",
+            "주방 • 무선 인터넷 • 에어컨 • 헤어드라이기"
+        ],
     "wish": false
   }
 ]
@@ -192,7 +200,8 @@ body
   "charge": 71466,
   "cleaningRatio": 0.02,
   "serviceRatio": 7.24,
-  "discountRatio": 4
+  "discountRatio": 4,
+  "review": 270
 }
 ```
 
