@@ -105,7 +105,7 @@ query prams
     "grade": 4.60,
     "review": 270,
     "description": "강남역 5번 출구에서 도보로 이동가능합니다. ...",
-    "option": [
+    "options": [
             "최대 인원 4명 • 침실 1개 • 침대 1개 • 욕실 1개",
             "주방 • 무선 인터넷 • 에어컨 • 헤어드라이기"
         ],
@@ -124,7 +124,7 @@ query prams
     "grade": 4.60,
     "review": 270,
     "description": "강남역 5번 출구에서 도보로 이동가능합니다. ...",
-    "option": [
+    "options": [
             "최대 인원 4명 • 침실 1개 • 침대 1개 • 욕실 1개",
             "주방 • 무선 인터넷 • 에어컨 • 헤어드라이기"
         ],
@@ -185,7 +185,10 @@ header
   "location": "서초구, 서울, 한국",
   "host": "레지던스 전체 호스트: Jong님",
   "hostImage": "url",
-  "option": ["option string", "opsion string"],
+  "options": [
+            "최대 인원 4명 • 침실 1개 • 침대 1개 • 욕실 1개",
+            "주방 • 무선 인터넷 • 에어컨 • 헤어드라이기"
+        ],
   "description": "강남역 5번 출구에서 도보로 이동가능합니다. 지하철 …",
   "charge": 72206,
   "wish": false
