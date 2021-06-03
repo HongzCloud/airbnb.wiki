@@ -199,7 +199,7 @@ header
 
 ### 숙소 예약 페이지 요청
 
-`GET /houses/{houseId}`
+`GET /reservation/{houseId}`
 
 - #### Request
 
@@ -223,7 +223,7 @@ header
 
 ### 숙소 예약 요청
 
-`POST /houses/{houseId}`
+`POST /reservation/{houseId}`
 
 - #### Request
 
@@ -340,7 +340,7 @@ header
 
 ### 숙소 예약 상세 정보 요청
 
-`GET /reservation/{houseId}`
+`GET /reservation/detail/{houseId}`
 
 - #### Request
 
